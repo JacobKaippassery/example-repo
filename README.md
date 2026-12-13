@@ -1,6 +1,6 @@
-Holiday Cost Calculator
+# Holiday Cost Calculator
 
-Project Description
+## Project Description
 
 This Python project calculates the estimated cost of a holiday based on the destination, number of nights, and car rental days.
 
